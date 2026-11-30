@@ -1,8 +1,8 @@
 {
   "version": 2,
   "buildCommand": "pnpm build",
-  "builds": [w
-    { "pnpm approve-builds
+  "builds": [
+    { "pnpm approve-builds"
       "@useinterstellar/scramjet@1.1.0-fixed, bufferutil@4.1.0, esbuild@0.28.2, workerd@1.20261117.1"
       "src": "src/server.js",
       "use": "@vercel/node",
