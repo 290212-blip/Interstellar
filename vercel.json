@@ -2,7 +2,7 @@
   "version": 2,
   "buildCommand": "pnpm build",
   "builds": [
-    { "pnpm approve-builds"
+    {
       "src": "src/server.js",
       "use": "@vercel/node",
       "config": {
